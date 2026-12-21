@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE pkgmetadata SYSTEM "http://www.gentoo.org/dtd/metadata.dtd">
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
 <pkgmetadata>
-        <maintainer>
-                <email>noring@nocrew.org</email>
-                <name>Fredrik Noring</name>
-        </maintainer>
-        <use>
-                <flag name="alsa">Add support for media-libs/alsa-lib (Advanced Linux Sound Architecture)</flag>
-                <flag name="doc">Add extra documentation. It is recommended to enable per package instead of globally</flag>
-        </use>
+	<maintainer type="person" proxied="yes">
+		<email>nicolas.parlant@parhuet.fr</email>
+		<name>Nicolas PARLANT</name>
+	</maintainer>
+	<maintainer type="project" proxied="proxy">
+		<email>proxy-maint@gentoo.org</email>
+		<name>Proxy Maintainers</name>
+	</maintainer>
+	<upstream>
+		<maintainer cc-on-bugs="yes">
+			<email>fredrik.noring@gmail.com</email>
+			<name>Fredrik Noring</name>
+		</maintainer>
+		<remote-id type="github">frno7/psgplay</remote-id>
+	</upstream>
 </pkgmetadata>
